@@ -1,159 +1,143 @@
-# Hi there, I'm Shidqi Musyaffa! 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Shidqi Musyaffa, computer science student in Depok, Indonesia. Computer vision, networks and machine learning.">
+</picture>
 
-<div align="center">
-  
-  ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=450&lines=Software+Engineer;Machine+Learning+Enthusiast;Network+Systems+Explorer;Systems+Developer)
-  
-</div>
+I'm Shidqi (he/him), and I learn by building things and seeing how they work underneath. Most of my projects either make sense of what a camera sees, train a model on text or images, or send data between computers. I'm open to collaborating on network systems and AI that runs offline.
 
----
+<p>
+  <a href="https://www.linkedin.com/in/shidqi-musyaffa-a01a39254/"><img src="https://img.shields.io/badge/LinkedIn-0969da?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/zenx_zaxa"><img src="https://img.shields.io/badge/Instagram-30363d?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
 
-<table width="100%" border="0" cellspacing="0" cellpadding="0">
+## Projects
+
+### Web security
+
+<table>
   <tr>
-    <td width="55%" valign="top">
-      <h3>🌱 About Me</h3>
-      <ul>
-        <li>📍 Based in <b>Depok, Indonesia</b></li>
-        <li>🎓 Computer Science student focusing on systems programming and deep learning architectures</li>
-        <li>👯 Open to collaborate on interesting network systems or offline AI projects</li>
-        <li>😄 Pronouns: <code>he/him</code></li>
-      </ul>
-    </td>
-    <td width="45%" valign="top" style="padding-left: 20px;">
-      <h3>💭 Favorite Quote</h3>
-      <blockquote>
-        <em>"Growing together and blooming together... it's one of the beautiful things. And I Believe, in any shape or form, The Promised Flower Will Blooms Beautifully"</em><br/>
-        — <strong>Maquia</strong>
-      </blockquote>
-    </td>
+    <td width="34%" valign="top"><b><a href="https://github.com/shidqisyaffa/TahanKlik">TahanKlik</a></b><br><sub>FastAPI, scikit-learn, JavaScript</sub></td>
+    <td width="66%" valign="top">Helps people in Indonesia check suspicious links from WhatsApp or SMS before they tap them. It explains the risk without ever opening the link. Developed from <a href="https://github.com/Vinviri/phishguard">PhishGuard</a> by Vinviri.</td>
   </tr>
 </table>
 
----
+### Computer vision
 
-## ⚡ Engineering Profile
-
-I am a Computer Science student and a project-driven developer. I enjoy building applications to understand how they work under the hood. For me, creating hands-on projects is the best way to explore new technologies, test engineering concepts, and grow my programming skills.
-
-### 🔬 Core Interests
-- **Network Programming & Concurrency** — Building serverless peer-to-peer applications, TCP/UDP client-server scripts, and chat systems to learn the fundamentals of network protocols, multi-threading, and socket communication.
-- **Artificial Intelligence & Local ML** — Experimenting with generative models (like GANs and WGAN-GP), Natural Language Processing (NLP) sentiment analysis, and text generation to explore the practical applications of deep learning.
-- **Parallel Computing & Graph Algorithms** — Exploring how to optimize intensive calculations, such as pathfinding and traffic flow simulation, using C++ with OpenMP and parallel JavaScript.
-- **Desktop & GUI Applications** — Wrapping command-line tools, diagnostics scanners, and scripts in clean, modern dark-themed desktop interfaces using Python (CustomTkinter) and Java.
-
-### 🛡️ Software Engineering Principles
-- **Keep it Simple & Functional** — I focus on building the simplest, most practical solution that works before introducing unnecessary complexity.
-- **Write Readable & Modular Code** — I structure my code cleanly so that it is easy to read, debug, and maintain, even months after I built the project.
-- **Optimize Based on Need** — I focus on performance improvements (like multi-threading or parallelization) when there is a clear, measurable bottleneck to solve.
-- **Value Hands-On Exploration** — I treat every bug and challenging feature as an opportunity to learn how systems, frameworks, and APIs operate behind the scenes.
-
----
-
-## 🚀 Featured Engineering Portfolio
-
-Here are the projects that highlight my engineering focus and problem-solving approach:
-
-| Project | Domain & Focus | Objective & Problem Solved | Key Tech Stack | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| 🔗 **[PeerLink](https://github.com/shidqisyaffa/PeerLink)** | **Network Programming (P2P)** | Facilitates direct, serverless node-to-node messaging. Built to explore Python's standard `socket` and `threading` modules, wrapped in a simple flat-dark desktop GUI. | `Python` `Sockets` `Threading` `Tkinter` | ![Active Development](https://img.shields.io/badge/Active--Dev-Green?style=flat-square) |
-| 🏙️ **[SmartCity Simulator](https://github.com/shidqisyaffa/SmartCity-Traffic-Simulator-Hybrid-C-OpenMP-Edition)** | **Parallel Computing (HPC)** | A traffic graph simulator built to benchmark Floyd-Warshall parallel shortest-path updates using a hybrid setup of C++ with OpenMP and Web Workers. | `C++` `OpenMP` `Node.js` `JavaScript` | ![Completed](https://img.shields.io/badge/Completed-Blue?style=flat-square) |
-| 🛡️ **[Network Intelligence Tool](https://github.com/shidqisyaffa/network-Intelligence-Tool)** | **Network Utilities & GUI** | A desktop dashboard that gathers diagnostic utilities like packet capturing, host discovery, and security scans into an accessible, clean dark-themed UI. | `Python` `CustomTkinter` `Sockets` `Requests` | ![Completed](https://img.shields.io/badge/Completed-Blue?style=flat-square) |
-| 🎨 **[WGAN-GP Painting Gen](https://github.com/shidqisyaffa/WGAN-GP-Wasserstein-GAN-with-Gradient-Penalty)** | **Generative AI** | Experimenting with Wasserstein GAN with Gradient Penalty, PyTorch residuals, and self-attention to synthesize painting-style digital artwork. | `Python` `PyTorch` `ResNet` `Jupyter` | ![Completed](https://img.shields.io/badge/Completed-Blue?style=flat-square) |
-| 💬 **[WuWa Sentiment Analysis](https://github.com/shidqisyaffa/Sentiment_analisis_wuwa_review)** | **NLP & Deep Learning** | Pre-processes and classifies play store reviews by integrating the Indonesian *Sastrawi* stemmer and TensorFlow/Keras classifiers to analyze player feedback. | `Python` `TensorFlow` `Keras` `Sastrawi` `Pandas` | ![Completed](https://img.shields.io/badge/Completed-Blue?style=flat-square) |
-
----
-
-## 🛠️ Tech Stack & Tooling
-
-<div align="center">
-
-#### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-#### AI, Deep Learning & NLP
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP%20%2F%20Sastrawi-000000?style=flat-square&logo=scikit-learn&logoColor=white)
-
-#### Generative AI & LLM Orchestration
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LM Studio](https://img.shields.io/badge/LM%20Studio-000000?style=flat-square&logo=lmstudio&logoColor=white)
-![Chainlit](https://img.shields.io/badge/Chainlit-F25F5C?style=flat-square&logo=chainlit&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-#### Vector Databases & Search Embeddings
-![Qdrant](https://img.shields.io/badge/Qdrant-000000?style=flat-square&logo=qdrant&logoColor=FF4D4D)
-![FAISS](https://img.shields.io/badge/FAISS-7B1FA2?style=flat-square&logo=meta&logoColor=white)
-
-#### Systems & Concurrency
-![Sockets](https://img.shields.io/badge/Socket%20Programming-0052CC?style=flat-square&logo=data-server&logoColor=white)
-![OpenMP](https://img.shields.io/badge/OpenMP%20Parallel-008080?style=flat-square&logo=cplusplus&logoColor=white)
-![Concurrency](https://img.shields.io/badge/Multithreading%20%26%20Concurrency-444444?style=flat-square&logo=cpu&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32%20%2F%20IoT-000000?style=flat-square&logo=espressif&logoColor=white)
-
-#### Frameworks, Desktop UI & Databases
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EE4326?style=flat-square&logo=codeigniter&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![CustomTkinter](https://img.shields.io/badge/CustomTkinter-000000?style=flat-square&logo=python&logoColor=white)
-
-#### Tools & DevOps
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions%20CI-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<table>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=shidqisyaffa&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="Shidqi Musyaffa's GitHub Stats" />
-    </td>
-    <td width="50%" valign="top" align="center">
-      <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=shidqisyaffa&layout=compact&theme=algolia&hide=purebasic" alt="Top Languages" />
-    </td>
+    <td width="34%" valign="top"><b><a href="https://github.com/shidqisyaffa/User-Drowsiness-Detection-System">Drowsiness Detection</a></b><br><sub>MediaPipe, OpenCV</sub></td>
+    <td width="66%" valign="top">Watches your eyes through a webcam and sounds an alarm when they stay closed too long. It also notices yawning.</td>
   </tr>
   <tr>
-    <td colspan="2" align="center" style="padding-top: 15px;">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=shidqisyaffa&theme=tokyonight" alt="Contribution Streak" />
-    </td>
+    <td valign="top"><b><a href="https://github.com/shidqisyaffa/Real-Time-Two-Stage-Facial-Emotion-Recognition-FER-">Facial Emotion Recognition</a></b><br><sub>YOLOv8, OpenCV, Flask</sub></td>
+    <td valign="top">Finds faces in live video, then sorts each one into seven emotions with a small model I trained on FER-2013.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/shidqisyaffa/Toyoki-Dance-Detector">Toyoki Dance Detector</a></b><br><sub>MediaPipe, OpenCV</sub></td>
+    <td valign="top">Cover your mouth with one hand and wave the other, and a cat starts dancing on screen with music.</td>
   </tr>
 </table>
 
----
+### Networks and systems
 
-## 📬 Connect with Me
+<table>
+  <tr>
+    <td width="34%" valign="top"><b><a href="https://github.com/shidqisyaffa/PeerLink">PeerLink</a></b><br><sub>Python sockets, threading, Tkinter</sub></td>
+    <td width="66%" valign="top">Chat and file sharing directly between computers, with no server. Files travel on their own connection, so chat keeps working during a transfer.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/shidqisyaffa/NetPulse-Pro">NetPulse Pro</a></b><br><sub>Python, CustomTkinter</sub></td>
+    <td valign="top">A desktop app that compares DNS server speeds, looks up subdomains, checks which addresses are online, and saves the results as a report.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/shidqisyaffa/SmartCity-Traffic-Simulator-Hybrid-C-OpenMP-Edition">SmartCity Traffic Simulator</a></b><br><sub>C++, OpenMP, Node.js</sub></td>
+    <td valign="top">Simulates city traffic to compare sequential and parallel shortest-path calculations. Built in a team of five.</td>
+  </tr>
+</table>
 
-<div align="center">
+### Language and generative models
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shidqi-musyaffa-a01a39254/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/zenx_zaxa)
+<table>
+  <tr>
+    <td width="34%" valign="top"><b><a href="https://github.com/shidqisyaffa/chat_pdf_v2">Chat PDF</a></b><br><sub>LangChain, FAISS, LM Studio, Streamlit</sub></td>
+    <td width="66%" valign="top">Answers questions about your PDFs with a language model that runs on your own computer, and shows where each answer came from.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/shidqisyaffa/Sentiment_analisis_wuwa_review">Wuthering Waves Review Sentiment</a></b><br><sub>TensorFlow, Sastrawi</sub></td>
+    <td valign="top">Compares three neural networks on 23,347 Play Store reviews written in Indonesian.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/shidqisyaffa/WGAN-GP-Wasserstein-GAN-with-Gradient-Penalty">WGAN-GP Paintings</a></b><br><sub>PyTorch</sub></td>
+    <td valign="top">Generates small painting-like images after training on about 5,000 paintings.</td>
+  </tr>
+</table>
 
-</div>
+## What I work with
 
----
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python)
+![JavaScript](https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript)
+![C++](https://img.shields.io/badge/C%2B%2B-30363d?style=flat-square&logo=cplusplus&logoColor=659ad2)
+![Java](https://img.shields.io/badge/Java-30363d?style=flat-square&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-30363d?style=flat-square&logo=php&logoColor=8993be)
+![Go](https://img.shields.io/badge/Go-30363d?style=flat-square&logo=go)
+![Kotlin](https://img.shields.io/badge/Kotlin-30363d?style=flat-square&logo=kotlin)
 
-<div align="center">
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=shidqisyaffa&color=2E9EF7&style=flat-square)
-  
-  <sub>⭐ Redesigned with care • Always coding, always learning.</sub>
-  
-</div>
+**Machine learning and vision**<br>
+![PyTorch](https://img.shields.io/badge/PyTorch-30363d?style=flat-square&logo=pytorch)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-30363d?style=flat-square&logo=tensorflow)
+![TensorRT](https://img.shields.io/badge/TensorRT-30363d?style=flat-square&logo=nvidia)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-30363d?style=flat-square&logo=scikitlearn)
+![OpenCV](https://img.shields.io/badge/OpenCV-30363d?style=flat-square&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-30363d?style=flat-square&logo=mediapipe)
+![Roboflow](https://img.shields.io/badge/Roboflow-30363d?style=flat-square&logo=roboflow&logoColor=a351fb)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-30363d?style=flat-square&logo=huggingface)
+![LangChain](https://img.shields.io/badge/LangChain-30363d?style=flat-square&logo=langchain&logoColor=white)
+
+**Mobile**<br>
+![Android Studio](https://img.shields.io/badge/Android_Studio-30363d?style=flat-square&logo=androidstudio)
+![FlutterFlow](assets/badge-flutterflow.svg)
+
+**Web and databases**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-30363d?style=flat-square&logo=fastapi)
+![Flask](https://img.shields.io/badge/Flask-30363d?style=flat-square&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-30363d?style=flat-square&logo=streamlit)
+![Chainlit](assets/badge-chainlit.svg)
+![React](https://img.shields.io/badge/React-30363d?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-30363d?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-30363d?style=flat-square&logo=vuedotjs)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-30363d?style=flat-square&logo=codeigniter)
+![MySQL](https://img.shields.io/badge/MySQL-30363d?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-30363d?style=flat-square&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-30363d?style=flat-square&logo=supabase)
+![Qdrant](https://img.shields.io/badge/Qdrant-30363d?style=flat-square&logo=qdrant&logoColor=ff4d6d)
+
+**Tools**<br>
+![Google Colab](https://img.shields.io/badge/Google_Colab-30363d?style=flat-square&logo=googlecolab)
+![Anaconda](https://img.shields.io/badge/Anaconda-30363d?style=flat-square&logo=anaconda)
+![MLflow](https://img.shields.io/badge/MLflow-30363d?style=flat-square&logo=mlflow)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-30363d?style=flat-square&logo=githubactions)
+![ESP32](https://img.shields.io/badge/ESP32-30363d?style=flat-square&logo=espressif)
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shidqisyaffa&amp;theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shidqisyaffa&amp;theme=github" width="100%" alt="Contributions over the last year, public repositories and time on GitHub">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shidqisyaffa&amp;theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shidqisyaffa&amp;theme=github" width="49%" alt="Languages used most across my repositories">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shidqisyaffa&amp;theme=github_dark&amp;utcOffset=7">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shidqisyaffa&amp;theme=github&amp;utcOffset=7" width="49%" alt="Commits by hour of the day in Jakarta time">
+  </picture>
+</p>
+
+## Favorite quote
+
+> "Growing together and blooming together... it's one of the beautiful things. And I Believe, in any shape or form, The Promised Flower Will Blooms Beautifully"
+>
+> Maquia

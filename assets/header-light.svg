@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-labelledby="t d">
+<title id="t">Shidqi Musyaffa</title>
+<desc id="d">Computer science student in Depok, Indonesia. A small graph of project names with a detection frame moving between them.</desc>
+<style>
+text{font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.l{font-size:13px;fill:#59636e}
+.f{transform:translate(596px,62px);animation:m 15s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes m{0.00%,12.00%{transform:translate(596px,62px)}16.67%,28.67%{transform:translate(770px,48px)}33.33%,45.33%{transform:translate(690px,118px)}50.00%,62.00%{transform:translate(806px,158px)}66.67%,78.67%{transform:translate(560px,170px)}83.33%,95.33%{transform:translate(684px,212px)}100%{transform:translate(596px,62px)}}
+@media (prefers-reduced-motion:reduce){.f{animation:none}}
+</style>
+<text x="8" y="112" font-size="52" font-weight="700" letter-spacing="-1.2" fill="#1f2328">Shidqi Musyaffa</text>
+<text x="10" y="150" font-size="21" fill="#1f2328">Computer science student in Depok, Indonesia</text>
+<text x="10" y="180" font-size="17" fill="#59636e">Computer vision, networks and machine learning</text>
+<line x1="596" y1="62" x2="770" y2="48" stroke="#d1d9e0" stroke-width="1.5"/>
+<line x1="596" y1="62" x2="690" y2="118" stroke="#d1d9e0" stroke-width="1.5"/>
+<line x1="770" y1="48" x2="690" y2="118" stroke="#d1d9e0" stroke-width="1.5"/>
+<line x1="690" y1="118" x2="806" y2="158" stroke="#d1d9e0" stroke-width="1.5"/>
+<line x1="596" y1="62" x2="560" y2="170" stroke="#d1d9e0" stroke-width="1.5"/>
+<line x1="560" y1="170" x2="684" y2="212" stroke="#d1d9e0" stroke-width="1.5"/>
+<line x1="690" y1="118" x2="684" y2="212" stroke="#d1d9e0" stroke-width="1.5"/>
+<line x1="806" y1="158" x2="684" y2="212" stroke="#d1d9e0" stroke-width="1.5"/>
+<circle cx="596" cy="62" r="6" fill="#818b98"/><text class="l" x="582" y="67" text-anchor="end">TahanKlik</text>
+<circle cx="770" cy="48" r="6" fill="#818b98"/><text class="l" x="770" y="26" text-anchor="middle">WGAN-GP</text>
+<circle cx="690" cy="118" r="6" fill="#818b98"/><text class="l" x="676" y="140" text-anchor="end">Emotion</text>
+<circle cx="806" cy="158" r="6" fill="#818b98"/><text class="l" x="806" y="190" text-anchor="middle">Drowsiness</text>
+<circle cx="560" cy="170" r="6" fill="#818b98"/><text class="l" x="560" y="204" text-anchor="middle">PeerLink</text>
+<circle cx="684" cy="212" r="6" fill="#818b98"/><text class="l" x="684" y="244" text-anchor="middle">SmartCity</text>
+<g class="f"><path d="M-16-8V-16H-8M8-16H16V-8M16 8V16H8M-8 16H-16V8" fill="none" stroke="#0969da" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle r="6" fill="#0969da"/></g></svg>
