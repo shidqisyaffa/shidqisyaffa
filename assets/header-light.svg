@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-labelledby="t d">
 <title id="t">Shidqi Musyaffa</title>
-<desc id="d">Computer science student in Depok, Indonesia. A small graph of project names with a detection frame moving between them.</desc>
+<desc id="d">ML and AI engineer in Depok, Indonesia. A small graph of project names with a detection frame moving between them.</desc>
 <style>
 text{font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 .l{font-size:13px;fill:#59636e}
@@ -9,8 +9,8 @@ text{font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-ser
 @media (prefers-reduced-motion:reduce){.f{animation:none}}
 </style>
 <text x="8" y="112" font-size="52" font-weight="700" letter-spacing="-1.2" fill="#1f2328">Shidqi Musyaffa</text>
-<text x="10" y="150" font-size="21" fill="#1f2328">Computer science student in Depok, Indonesia</text>
-<text x="10" y="180" font-size="17" fill="#59636e">Computer vision, networks and machine learning</text>
+<text x="10" y="150" font-size="21" fill="#1f2328">ML and AI engineer in Depok, Indonesia</text>
+<text x="10" y="180" font-size="17" fill="#59636e">LLMs, computer vision, drones and CCTV</text>
 <line x1="596" y1="62" x2="770" y2="48" stroke="#d1d9e0" stroke-width="1.5"/>
 <line x1="596" y1="62" x2="690" y2="118" stroke="#d1d9e0" stroke-width="1.5"/>
 <line x1="770" y1="48" x2="690" y2="118" stroke="#d1d9e0" stroke-width="1.5"/>

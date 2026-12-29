@@ -1,9 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Shidqi Musyaffa, computer science student in Depok, Indonesia. Computer vision, networks and machine learning.">
+  <img src="assets/header-light.svg" width="100%" alt="Shidqi Musyaffa, ML and AI engineer in Depok, Indonesia. LLMs, computer vision, drones and CCTV.">
 </picture>
 
-I'm Shidqi (he/him), and I learn by building things and seeing how they work underneath. Most of my projects either make sense of what a camera sees, train a model on text or images, or send data between computers. I'm open to collaborating on network systems and AI that runs offline.
+I'm Shidqi (he/him), a machine learning and AI engineer with a computer science background. I work with LLMs and computer vision, and with drones and CCTV.
+
+I learn by building things and seeing how they work underneath, so you'll also find network tools and a few playful experiments here. I'm open to collaborating on network systems and AI that runs offline.
 
 <p>
   <a href="https://www.linkedin.com/in/shidqi-musyaffa-a01a39254/"><img src="https://img.shields.io/badge/LinkedIn-0969da?style=for-the-badge" alt="LinkedIn"></a>
