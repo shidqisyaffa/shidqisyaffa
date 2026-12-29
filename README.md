@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Shidqi Musyaffa, ML and AI engineer in Depok, Indonesia. LLMs, computer vision, drones and CCTV.">
+  <img src="assets/header-light.svg" width="100%" alt="Shidqi Musyaffa, ML and AI engineer in Depok, Indonesia. LLMs and computer vision.">
 </picture>
 
-I'm Shidqi (he/him), a machine learning and AI engineer with a computer science background. I work with LLMs and computer vision, and with drones and CCTV.
+I'm Shidqi (he/him), a machine learning and AI engineer with a computer science background. I work with LLMs and computer vision.
 
 I learn by building things and seeing how they work underneath, so you'll also find network tools and a few playful experiments here. I'm open to collaborating on network systems and AI that runs offline.
 
